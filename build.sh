@@ -19,7 +19,7 @@ git clone --depth=1 -b main https://github.com/xiaofenshou2/dobby.git $DOBBY_DIR
 SRC_DIR=$PWD/$DOBBY_DIR
 
 echo "[4/6] CMake 配置 (arm64-v8a) ..."
-mkdir -p build && cd build
+mkdir -p build_out && cd build_out
 cmake -S "$SRC_DIR" -B . \
   -DCMAKE_TOOLCHAIN_FILE=$NDK_HOME/build/cmake/android.toolchain.cmake \
   -DANDROID_ABI=arm64-v8a \
