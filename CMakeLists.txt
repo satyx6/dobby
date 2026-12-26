@@ -17,7 +17,7 @@ if(NOT DEFINED DOBBY_ROOT)
     set(DOBBY_ROOT ${CMAKE_SOURCE_DIR})
 endif()
 
-add_subdirectory(${DOBBY_ROOT} ${CMAKE_BINARY_DIR}/dobby_build)
+add_subdirectory(${DOBBY_ROOT} ${CMAKE_BINARY_DIR}/dobby_bin)
 
 # 产物名固定为 libdobby.a（Dobby 内部 target 名就是 dobby）
 # 构建后可在 build/libs/arm64-v8a/libdobby.a 找到
